@@ -66,6 +66,22 @@ Ingeniería aeroespacial estudiantil · TEC, Costa Rica
 
 <br><br>
 
+## Sala VII · Órbita
+
+<img src="img/irazu-render.jpg" width="100%" alt="Render del satélite Irazú en el espacio">
+<br><b>Irazú</b><br><sub>Primer satélite de Costa Rica · en órbita en 2018 · proyecto del TEC y la ACAE</sub>
+
+<br><br>
+
+<table>
+<tr>
+<td width="50%" align="center"><img src="img/irazu-despiece.jpg" alt="Despiece del satélite Irazú"><br><b>Irazú, por partes</b></td>
+<td width="50%" align="center"><img src="img/irazu-laboratorio.jpg" alt="El satélite Irazú abierto en el laboratorio"><br><b>En el laboratorio</b></td>
+</tr>
+</table>
+
+<br>
+
 [Instagram](https://www.instagram.com/tecspace_cr/) · [Correo](mailto:tecspacecr@gmail.com)
 
 </div>
