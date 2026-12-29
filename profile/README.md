@@ -137,6 +137,10 @@ Ingeniería aeroespacial estudiantil · TEC, Costa Rica
 
 <table>
 <tr>
+<td align="center" width="50%"><img src="img/archivo/banco-campo.jpg" width="100%" alt="Banco de pruebas de motores sobre el césped"><br><sub><b>Banco de pruebas de motores</b></sub></td>
+<td align="center" width="50%"><img src="img/archivo/banco-detalle.jpg" width="100%" alt="Detalle de los rodamientos del banco de pruebas"><br><sub><b>Banco de pruebas · detalle</b></sub></td>
+</tr>
+<tr>
 <td align="center" width="50%"><img src="img/archivo/equipo.jpg" width="100%" alt="Integrantes de TECSpace al aire libre con un banco de pruebas"><br><sub><b>El equipo</b></sub></td>
 <td align="center" width="50%"><img src="img/archivo/armando.jpg" width="100%" alt="Dos integrantes armando un cohete"><br><sub><b>Armando un cohete</b></sub></td>
 </tr>
