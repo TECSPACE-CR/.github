@@ -82,6 +82,25 @@ Ingeniería aeroespacial estudiantil · TEC, Costa Rica
 
 <br>
 
+## Sala VIII · Hardware abierto
+
+<sub>Satélites de código abierto que explicamos en nuestros reels. Los diseños son de sus autores; los renders, de TECSPACE.</sub>
+
+<br><br>
+
+<table>
+<tr>
+<td width="50%" align="center"><a href="https://github.com/oresat"><img src="img/oresat.jpg" alt="Render del CubeSat OreSat en órbita"></a><br><b>OreSat</b><br><sub>Portland State Aerospace Society · CERN-OHL v2</sub></td>
+<td width="50%" align="center"><a href="https://github.com/oresat"><img src="img/oresat-ruedas.jpg" alt="Render de las cuatro ruedas de reacción de OreSat"></a><br><b>Ruedas de reacción</b><br><sub>Cómo gira un CubeSat en el vacío</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="https://github.com/proveskit"><img src="img/proves.jpg" alt="Render del CubeSat PROVES 1U"></a><br><b>PROVES 1U</b><br><sub>PROVES Kit · CERN-OHL-W v2</sub></td>
+<td width="50%" align="center"><a href="https://github.com/proveskit"><img src="img/proves-bobinas.jpg" alt="Render de las bobinas magnetorque de PROVES"></a><br><b>Magnetorques</b><br><sub>Bobinas que orientan con el campo de la Tierra</sub></td>
+</tr>
+</table>
+
+<br>
+
 [Instagram](https://www.instagram.com/tecspace_cr/) · [Correo](mailto:tecspacecr@gmail.com)
 
 </div>
