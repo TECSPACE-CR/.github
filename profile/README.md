@@ -115,7 +115,7 @@ Ingeniería aeroespacial estudiantil · TEC, Costa Rica
 
 ## Sala X · Archivo
 
-<sub>Primeros diseños de TECSpace, recuperados de su sitio web de 2022.</sub>
+<sub>Primeros diseños y fotos de TECSpace, recuperados de su historia.</sub>
 
 <table>
 <tr>
@@ -132,6 +132,17 @@ Ingeniería aeroespacial estudiantil · TEC, Costa Rica
 </tr>
 <tr>
 <td align="center" colspan="2"><img src="img/archivo/rover.jpg" width="60%" alt="Render de un primer diseño del rover"><br><sub><b>Primeros pasos del rover</b></sub></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td align="center" width="50%"><img src="img/archivo/equipo.jpg" width="100%" alt="Integrantes de TECSpace al aire libre con un banco de pruebas"><br><sub><b>El equipo</b></sub></td>
+<td align="center" width="50%"><img src="img/archivo/armando.jpg" width="100%" alt="Dos integrantes armando un cohete"><br><sub><b>Armando un cohete</b></sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="img/archivo/desierto.jpg" width="100%" alt="Integrantes con la bandera de Costa Rica en el desierto"><br><sub><b>En el desierto</b></sub></td>
+<td align="center" width="50%"><img src="img/archivo/esrange.jpg" width="100%" alt="Integrantes con la bandera de Costa Rica frente al Esrange Space Center"><br><sub><b>Esrange · Suecia</b></sub></td>
 </tr>
 </table>
 
