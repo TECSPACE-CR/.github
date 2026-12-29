@@ -101,7 +101,7 @@ Ingeniería aeroespacial estudiantil · TEC, Costa Rica
 
 <br>
 
-<a href="https://gitlab.com/librespacefoundation/satnogs/satnogs-rotator"><img src="img/satnogs-rotor.webp" width="70%" alt="Animación del rotor de antenas SatNOGS girando"></a>
+<a href="https://gitlab.com/librespacefoundation/satnogs/satnogs-rotator"><img src="img/satnogs-rotor-rx.webp" width="70%" alt="Animación del rotor de antenas SatNOGS con la carcasa transparente"></a>
 <br><b>SatNOGS Rotator v3</b><br><sub>Rotor que apunta las antenas de una estación terrena · Libre Space Foundation · CERN-OHL v1.2<br>Es el que usa Delta Lab (TEC) en su estación</sub>
 
 <br><br>
