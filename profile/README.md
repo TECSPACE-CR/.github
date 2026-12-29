@@ -10,8 +10,8 @@ Ingeniería aeroespacial estudiantil · TEC, Costa Rica
 
 <table>
 <tr>
-<td width="50%" align="center"><a href="https://github.com/TECSPACE-CR/CANSAT"><img src="img/cansat.jpg" alt="Render del CanSat ensamblado"></a><br><b>CanSat v2</b><br><sub>Satélite del tamaño de una lata · en diseño</sub></td>
-<td width="50%" align="center"><a href="https://github.com/TECSPACE-CR/WEBMASTER/tree/main/Post%20Tobera"><img src="img/tobera.jpg" alt="Render de una tobera de cobre"></a><br><b>Tobera</b><br><sub>Campana Rao</sub></td>
+<td width="50%" align="center"><a href="https://github.com/TECSPACE-CR/CANSAT"><img src="img/cansat.webp" alt="Render del CanSat ensamblado"></a><br><b>CanSat v2</b><br><sub>Satélite del tamaño de una lata · en diseño</sub></td>
+<td width="50%" align="center"><a href="https://github.com/TECSPACE-CR/WEBMASTER/tree/main/Post%20Tobera"><img src="img/tobera.webp" alt="Render de una tobera de cobre"></a><br><b>Tobera</b><br><sub>Campana Rao · arranque simulado</sub></td>
 </tr>
 </table>
 
@@ -31,14 +31,14 @@ Ingeniería aeroespacial estudiantil · TEC, Costa Rica
 
 ## Sala III · Por dentro
 
-<a href="https://github.com/TECSPACE-CR/CANSAT"><img src="img/electronica.jpg" width="100%" alt="Render de las placas del CanSat"></a>
-<br><b>Electrónica del CanSat</b><br><sub>Potencia, cómputo, radio y sensores</sub>
+<a href="https://github.com/TECSPACE-CR/CANSAT"><img src="img/electronica.webp" width="70%" alt="Animación de la antena LoRa del CanSat"></a>
+<br><b>Antena LoRa del CanSat</b><br><sub>Campo calculado por simulación</sub>
 
 <br><br>
 
 <table>
 <tr>
-<td width="50%" align="center"><a href="https://github.com/TECSPACE-CR/CANSAT"><img src="img/despiece.jpg" alt="Render del CanSat en vista explosionada"></a><br><b>CanSat, pieza por pieza</b></td>
+<td width="50%" align="center"><a href="https://github.com/TECSPACE-CR/CANSAT"><img src="img/despiece.webp" alt="Render del CanSat en vista explosionada"></a><br><b>CanSat, pieza por pieza</b></td>
 <td width="50%" align="center"><a href="https://github.com/TECSPACE-CR/BIODOMO"><img src="img/biodomo-corte.jpg" alt="Render en corte de BIODOMO"></a><br><b>BIODOMO, en corte</b></td>
 </tr>
 </table>
@@ -47,14 +47,14 @@ Ingeniería aeroespacial estudiantil · TEC, Costa Rica
 
 ## Sala IV · Vida
 
-<a href="https://github.com/TECSPACE-CR/BIODOMO"><img src="img/biodomo.jpg" width="100%" alt="Render de la torre aeropónica de BIODOMO"></a>
+<a href="https://github.com/TECSPACE-CR/BIODOMO"><img src="img/biodomo.webp" width="100%" alt="Render de la torre aeropónica de BIODOMO"></a>
 <br><b>BIODOMO</b><br><sub>Aeroponía para ambientes extremos · IAC 2022</sub>
 
 <br><br>
 
 ## Sala V · Mar
 
-<a href="https://github.com/TECSPACE-CR/MARLUP-IAC"><img src="img/marlup-oleaje.jpg" width="100%" alt="Render de MARLUP de seis pistones inclinada por el oleaje"></a>
+<a href="https://github.com/TECSPACE-CR/MARLUP-IAC"><img src="img/marlup-oleaje.webp" width="70%" alt="Render de MARLUP de seis pistones inclinada por el oleaje"></a>
 <br><b>MARLUP</b><br><sub>Plataforma de seis pistones para lanzar cohetes desde el mar · en desarrollo</sub>
 
 <br><br>
@@ -90,12 +90,12 @@ Ingeniería aeroespacial estudiantil · TEC, Costa Rica
 
 <table>
 <tr>
-<td width="50%" align="center"><a href="https://github.com/oresat"><img src="img/oresat.jpg" alt="Render del CubeSat OreSat en órbita"></a><br><b>OreSat</b><br><sub>Portland State Aerospace Society · CERN-OHL v2</sub></td>
-<td width="50%" align="center"><a href="https://github.com/oresat"><img src="img/oresat-ruedas.jpg" alt="Render de las cuatro ruedas de reacción de OreSat"></a><br><b>Ruedas de reacción</b><br><sub>Cómo gira un CubeSat en el vacío</sub></td>
+<td width="50%" align="center"><a href="https://github.com/oresat"><img src="img/oresat.webp" alt="Render del CubeSat OreSat en órbita"></a><br><b>OreSat</b><br><sub>Portland State Aerospace Society · CERN-OHL v2</sub></td>
+<td width="50%" align="center"><a href="https://github.com/oresat"><img src="img/oresat-ruedas.webp" alt="Render de las cuatro ruedas de reacción de OreSat"></a><br><b>Ruedas de reacción</b><br><sub>Cómo gira un CubeSat en el vacío</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><a href="https://github.com/proveskit"><img src="img/proves.jpg" alt="Render del CubeSat PROVES 1U"></a><br><b>PROVES 1U</b><br><sub>PROVES Kit · CERN-OHL-W v2</sub></td>
-<td width="50%" align="center"><a href="https://github.com/proveskit"><img src="img/proves-bobinas.jpg" alt="Render de las bobinas magnetorque de PROVES"></a><br><b>Magnetorques</b><br><sub>Bobinas que orientan con el campo de la Tierra</sub></td>
+<td width="50%" align="center"><a href="https://github.com/proveskit"><img src="img/proves.webp" alt="Render del CubeSat PROVES 1U"></a><br><b>PROVES 1U</b><br><sub>PROVES Kit · CERN-OHL-W v2</sub></td>
+<td width="50%" align="center"><a href="https://github.com/proveskit"><img src="img/proves-bobinas.webp" alt="Render de las bobinas magnetorque de PROVES"></a><br><b>Magnetorques</b><br><sub>Bobinas que orientan con el campo de la Tierra</sub></td>
 </tr>
 </table>
 
