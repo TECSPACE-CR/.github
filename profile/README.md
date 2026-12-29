@@ -19,7 +19,19 @@ Ingeniería aeroespacial estudiantil · TEC, Costa Rica
 
 <br>
 
-## Sala II · Por dentro
+## Sala II · Fuego
+
+<a href="https://github.com/TECSPACE-CR/ORocket-LiqSim"><img src="img/orocket-temperatura.gif" width="100%" alt="Simulación 3D de la temperatura del gas en un motor cohete líquido"></a>
+<br><b>ORocket-LiqSim · Temperatura</b><br><sub>Simulador 3D de motores cohete líquidos · por Jean Paul (JpUser1234)</sub>
+
+<br><br>
+
+<a href="https://github.com/TECSPACE-CR/ORocket-LiqSim"><img src="img/orocket-mach.gif" width="100%" alt="Simulación 3D del número de Mach en un motor cohete líquido"></a>
+<br><b>ORocket-LiqSim · Número de Mach</b>
+
+<br><br>
+
+## Sala III · Por dentro
 
 <a href="https://github.com/TECSPACE-CR/CANSAT"><img src="img/electronica.jpg" width="100%" alt="Render de las placas del CanSat"></a>
 <br><b>Electrónica del CanSat</b><br><sub>Potencia, cómputo, radio y sensores</sub>
@@ -35,14 +47,14 @@ Ingeniería aeroespacial estudiantil · TEC, Costa Rica
 
 <br>
 
-## Sala III · Vida
+## Sala IV · Vida
 
 <a href="https://github.com/TECSPACE-CR/BIODOMO"><img src="img/biodomo.jpg" width="100%" alt="Render de la torre aeropónica de BIODOMO"></a>
 <br><b>BIODOMO</b><br><sub>Aeroponía para ambientes extremos · IAC 2022</sub>
 
 <br><br>
 
-## Sala IV · Mar
+## Sala V · Mar
 
 <a href="https://github.com/TECSPACE-CR/MARLUP-IAC"><img src="img/marlup-oleaje.jpg" width="100%" alt="Render de MARLUP inclinada por el oleaje"></a>
 <br><b>MARLUP</b><br><sub>Plataforma autoestabilizada para lanzar cohetes desde el mar</sub>
