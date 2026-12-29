@@ -113,6 +113,40 @@ Ingeniería aeroespacial estudiantil · TEC, Costa Rica
 
 <br><br>
 
+## Sala X · Archivo
+
+<sub>Primeros diseños de TECSpace, recuperados de su sitio web de 2022.</sub>
+
+<table>
+<tr>
+<td align="center" width="50%"><img src="img/archivo/miravalles.png" width="100%" alt="Render del cohete Miravalles-I con sus partes"><br><sub><b>Miravalles-I · cohete para CanSats</b></sub></td>
+<td align="center" width="50%"><img src="img/archivo/motorm.png" width="100%" alt="Render del motor sólido K-1306"><br><sub><b>Motor K-1306</b></sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="img/archivo/payload.png" width="100%" alt="Render del mecanismo de liberación de carga"><br><sub><b>Liberación de la carga</b></sub></td>
+<td align="center" width="50%"><img src="img/archivo/cohetemulti.png" width="100%" alt="Modelo CAD del cohete multietapa"><br><sub><b>Cohete multietapa</b></sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="img/archivo/plataformacerr.png" width="100%" alt="Render de la primera plataforma marina cerrada"><br><sub><b>Primera plataforma marina · cerrada</b></sub></td>
+<td align="center" width="50%"><img src="img/archivo/plataformaabie.png" width="100%" alt="Render de la primera plataforma marina abierta"><br><sub><b>Primera plataforma marina · abierta</b></sub></td>
+</tr>
+<tr>
+<td align="center" colspan="2"><img src="img/archivo/rover.jpg" width="60%" alt="Render de un primer diseño del rover"><br><sub><b>Primeros pasos del rover</b></sub></td>
+</tr>
+</table>
+
+| Año | Hito |
+|:---:|---|
+| 2018 | Nace TECSpace con 5 estudiantes · Proyecto Irazú · primer taller de CanSats |
+| 2019 | Primer banco de pruebas de motores · primeros cohetes · dos artículos en el IAC |
+| 2020 | Cuatro divisiones · inicia Miravalles-I |
+| 2021 | Curso de cohetería computacional · biblioteca TREL · premio en el Mission Idea Contest |
+| 2022 | BIODOMO en el IAC de París |
+| 2024 | Cinco proyectos en el Congreso Espacial Centroamericano |
+| 2026 | Eclipse en el Congreso Espacial Centroamericano · CanSat v2 |
+
+<br><br>
+
 [Instagram](https://www.instagram.com/tecspace_cr/) · [Correo](mailto:tecspacecr@gmail.com)
 
 </div>
