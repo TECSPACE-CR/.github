@@ -101,6 +101,13 @@ Ingeniería aeroespacial estudiantil · TEC, Costa Rica
 
 <br>
 
+## Sala IX · Laboratorio
+
+<a href="https://github.com/Setec-Lab/MPC_cell_tester"><img src="https://raw.githubusercontent.com/Setec-Lab/MPC_cell_tester/master/Board/render/finalfinal.PNG" width="100%" alt="Render del probador de celdas MPC de SETECLab en su caja transparente"></a>
+<br><b>Probador de celdas MPC</b><br><sub>Carga y descarga de celdas para CubeSat 1U · SETECLab, TEC<br>Proyecto y render: Kevin Gómez Villagra y Juan J. Rojas</sub>
+
+<br><br>
+
 [Instagram](https://www.instagram.com/tecspace_cr/) · [Correo](mailto:tecspacecr@gmail.com)
 
 </div>
