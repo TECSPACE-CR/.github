@@ -1,0 +1,54 @@
+<div align="center">
+
+<a href="https://github.com/TECSPACE-CR/MARLUP-CONTROL-LAB"><img src="img/marlup.jpg" width="100%" alt="Render de MARLUP flotando en el mar"></a>
+
+# T E C S P A C E
+
+Ingeniería aeroespacial estudiantil · TEC, Costa Rica
+
+<br>
+
+## Sala I · Cielo
+
+<table>
+<tr>
+<td width="50%" align="center"><a href="https://github.com/TECSPACE-CR/CANSAT"><img src="img/cansat.jpg" alt="Render del CanSat ensamblado"></a><br><b>CanSat v2</b><br><sub>Satélite del tamaño de una lata · en diseño</sub></td>
+<td width="50%" align="center"><a href="https://github.com/TECSPACE-CR/WEBMASTER/tree/main/Post%20Tobera"><img src="img/tobera.jpg" alt="Render de una tobera de cobre"></a><br><b>Tobera</b><br><sub>Campana Rao</sub></td>
+</tr>
+</table>
+
+<br>
+
+## Sala II · Por dentro
+
+<a href="https://github.com/TECSPACE-CR/CANSAT"><img src="img/electronica.jpg" width="100%" alt="Render de las placas del CanSat"></a>
+<br><b>Electrónica del CanSat</b><br><sub>Potencia, cómputo, radio y sensores</sub>
+
+<br><br>
+
+<table>
+<tr>
+<td width="50%" align="center"><a href="https://github.com/TECSPACE-CR/CANSAT"><img src="img/despiece.jpg" alt="Render del CanSat en vista explosionada"></a><br><b>CanSat, pieza por pieza</b></td>
+<td width="50%" align="center"><a href="https://github.com/TECSPACE-CR/BIODOMO"><img src="img/biodomo-corte.jpg" alt="Render en corte de BIODOMO"></a><br><b>BIODOMO, en corte</b></td>
+</tr>
+</table>
+
+<br>
+
+## Sala III · Vida
+
+<a href="https://github.com/TECSPACE-CR/BIODOMO"><img src="img/biodomo.jpg" width="100%" alt="Render de la torre aeropónica de BIODOMO"></a>
+<br><b>BIODOMO</b><br><sub>Aeroponía para ambientes extremos · IAC 2022</sub>
+
+<br><br>
+
+## Sala IV · Mar
+
+<a href="https://github.com/TECSPACE-CR/MARLUP-IAC"><img src="img/marlup-oleaje.jpg" width="100%" alt="Render de MARLUP inclinada por el oleaje"></a>
+<br><b>MARLUP</b><br><sub>Plataforma autoestabilizada para lanzar cohetes desde el mar</sub>
+
+<br><br>
+
+[Instagram](https://www.instagram.com/tecspace_cr/) · [Correo](mailto:tecspacecr@gmail.com)
+
+</div>
