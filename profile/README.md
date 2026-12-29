@@ -1,8 +1,6 @@
 <div align="center">
 
-<a href="https://github.com/TECSPACE-CR/MARLUP-CONTROL-LAB"><img src="img/marlup.jpg" width="100%" alt="Render de MARLUP de seis pistones flotando en el mar"></a>
-
-# T E C S P A C E
+<img src="img/banner-navidad.png" width="100%" alt="TECSPACE con gorro navideño">
 
 Ingeniería aeroespacial estudiantil · TEC, Costa Rica
 
