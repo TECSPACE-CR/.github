@@ -59,6 +59,13 @@ Ingeniería aeroespacial estudiantil · TEC, Costa Rica
 
 <br><br>
 
+## Sala VI · Tierra
+
+<img src="img/rover-poas-oruga.png" width="100%" alt="Render CAD de la oruga y la suspensión del Rover Poás">
+<br><b>Rover Poás · Oruga y suspensión</b><br><sub>Diseño de André Arias</sub>
+
+<br><br>
+
 [Instagram](https://www.instagram.com/tecspace_cr/) · [Correo](mailto:tecspacecr@gmail.com)
 
 </div>
