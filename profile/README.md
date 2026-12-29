@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://github.com/TECSPACE-CR/MARLUP-CONTROL-LAB"><img src="img/marlup.jpg" width="100%" alt="Render de MARLUP flotando en el mar"></a>
+<a href="https://github.com/TECSPACE-CR/MARLUP-CONTROL-LAB"><img src="img/marlup.jpg" width="100%" alt="Render de MARLUP de seis pistones flotando en el mar"></a>
 
 # T E C S P A C E
 
@@ -56,8 +56,8 @@ Ingeniería aeroespacial estudiantil · TEC, Costa Rica
 
 ## Sala V · Mar
 
-<a href="https://github.com/TECSPACE-CR/MARLUP-IAC"><img src="img/marlup-oleaje.jpg" width="100%" alt="Render de MARLUP inclinada por el oleaje"></a>
-<br><b>MARLUP</b><br><sub>Plataforma autoestabilizada para lanzar cohetes desde el mar</sub>
+<a href="https://github.com/TECSPACE-CR/MARLUP-IAC"><img src="img/marlup-oleaje.jpg" width="100%" alt="Render de MARLUP de seis pistones inclinada por el oleaje"></a>
+<br><b>MARLUP</b><br><sub>Plataforma de seis pistones para lanzar cohetes desde el mar · en desarrollo</sub>
 
 <br><br>
 
